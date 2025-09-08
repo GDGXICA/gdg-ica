@@ -1,0 +1,62 @@
+{
+  "project_info": {
+    "project_number": "258291389182",
+    "project_id": "gdg-ica",
+    "storage_bucket": "gdg-ica.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:258291389182:android:c89a491d6d81c2e8744baf",
+        "android_client_info": {
+          "package_name": "com.example.gdg_ica"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "258291389182-a3u5oinc6vp5hdiojab3ujso2qvtu9m1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.gdg_ica",
+            "certificate_hash": "bc7b70ed9db053b0eb3e130945332ba8ab25b7f2"
+          }
+        },
+        {
+          "client_id": "258291389182-dabg1jlv3h86t9hf9aut1mv2uqb7ekis.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.gdg_ica",
+            "certificate_hash": "857045a3ba22227f35831ce5e7c29b4005e0d7bc"
+          }
+        },
+        {
+          "client_id": "258291389182-momt9crhgf871fqnlda1q3p0nmd181hr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCq5qGBa3qblv0ddFAK0AL9qsMaR8LP1RQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "258291389182-momt9crhgf871fqnlda1q3p0nmd181hr.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "258291389182-ahi1mvp3d74dk3rlkbcc68lado45rdlc.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.gdgIca"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

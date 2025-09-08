@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"gdg-ica","appId":"1:258291389182:android:c89a491d6d81c2e8744baf","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"gdg-ica","configurations":{"android":"1:258291389182:android:c89a491d6d81c2e8744baf","ios":"1:258291389182:ios:6b82440a2dedce7e744baf"}}}}}}
